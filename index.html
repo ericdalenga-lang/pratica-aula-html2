@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página - Fontes, Mapa e Vídeo</title>
+
+    <!-- 1. Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <body>
+
+        <header>
+            <h1>Minha Página Completa</h1>
+            <p>fontes, mapa e vídeo em HTML</p>
+        </header>
+        <main>
+            <section>
+                <h2> Sobre o local</h2>
+                <p>
+                    Este texto usa a fonte <strong>Roboto</strong>,
+                imprtada do Google Fonts. Fontes externas deixam o site com uma aparência mais profissional.
+            </p>
+            <p>Você pode combinar várias fontes: uma para títulos e outra para o corpo do texto.
+            </p>
+            </section>
+            
+            <!-- Para trocar o mapa:       -->
+             <!-- 1. Acesse maps.google.com -->
+              <!-- 2. Compartilhar > Incoporar mapa  -->
+              <!-- 3. Colar o scr e cole abaixo do mapa -->
+               <section>
+                <h2>Lopcalizção</h2>
+                <p>Encontre-nos no mapa abaixo:</p>
+                <div class="mapa-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.1234567890123!2d-46.1234567890123!3d-23.1234567890123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce123456789012%3A0x1234567890123456!2sLocaliza%C3%A7%C3%A3o%20Exemplo!5e0!3m2!1spt-BR!2sbr!4v1234567890123" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                allowfullscreen="" loading="lazy">
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                title="Mapa da localização">
+                </iframe>
+                </div>
+               </section>
+               <!-- Coloque o video na pasta video/ -->
+                <!-- Troque meu-Video.mp4 pelo seu arquivo -->
+                 <section>
+                    <h2>Vídeo</h2>
+                  <div class="video-container">
+                    <video controls loop poster="imagens/capa.jpg">
+                        <source src="video/BOB.mp4" type="video/mp4">
+                        <source src="video/meu-video.webm" type="video/webm">
+                        Seu navegador não suporta o elemento de vídeo.
+                    </video>
+                </div>
+                <p class="video=info">
+                    Formatos suportados: MP4  (recommendado), WebM, OGG
+                </p>
+                    </section>
+        </main>
+        <footer>
+            <p>Aula de Frontend &mdash; Fontes, Mapa e Vídeo</p>
+        </footer>
+
+    </body>
+    </html>
+    
